@@ -1,0 +1,17 @@
+llama-index>=0.10.0
+llama-index-llms-openai>=0.2.0
+llama-index-embeddings-huggingface>=0.3.0
+llama-index-vector-stores-milvus>=0.2.0
+pymilvus>=2.4.0
+sentence-transformers>=2.7.0
+python-dotenv>=1.0.0
+pypdf>=4.0.0
+rank-bm25>=0.2.2
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
+networkx>=3.2
+pandas>=2.2.0
+numpy>=1.26.0
+tqdm>=4.66.0
+nltk>=3.8.0
+spacy>=3.7.0
